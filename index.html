@@ -48,7 +48,8 @@
 
   .actions{position:fixed;inset-inline:0;bottom:0;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));
     background:linear-gradient(180deg,rgba(7,11,16,.2),rgba(7,11,16,.96) 40%);display:flex;gap:10px;max-width:560px;margin:0 auto}
-  .actions button{flex:1;min-height:64px;font-size:16px;font-weight:800;border-radius:18px}
+  .actions button{flex:1;min-height:64px;font-size:16px;font-weight:800;border-radius:18px;white-space:nowrap;padding:0 8px}
+  @media (max-width:340px){ .actions button{font-size:14px} }
   #btnMain{background:linear-gradient(145deg,#c9ff5e,#8cc72f);color:#101a05;border:0;flex:1.6}
   #btnMain.stop{background:linear-gradient(145deg,#ff8a8a,#e14b4b);color:#2a0808}
   #btnSecond{max-width:120px;background:var(--panel2);border-color:#2c3d51;font-weight:700}
